@@ -1,0 +1,7 @@
+@layer motion{
+.js [data-in]{opacity:0;translate:var(--dx,0) var(--dy,0)}
+.js [data-in].go{opacity:1;translate:0 0;transition:translate 1.3s var(--ease),opacity .7s var(--ease)}
+.cur{position:fixed;left:0;top:0;z-index:50;pointer-events:none;color:#fff;transition:transform .12s linear,opacity .3s;opacity:0}
+.cur b{position:absolute;left:14px;top:16px;font:600 10px/1 'IBM Plex Sans';color:#000;padding:3px 6px;border-radius:3px;white-space:nowrap}
+.caret{display:inline-block;width:.08em;height:.9em;background:currentColor;margin-left:2px;vertical-align:-.05em;animation:bl .8s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){html:not(.fm){scroll-behavior:auto}html:not(.fm) .hs{height:auto}html:not(.fm) .stick{position:static;height:auto;padding-top:0}html:not(.fm) .track{overflow-x:auto}html:not(.fm) .tile{transition:none}}}
