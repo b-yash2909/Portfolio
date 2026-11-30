@@ -2,7 +2,7 @@
 
 An animated, laptop-first portfolio built with plain HTML, CSS and JavaScript. No frameworks, no build step, no dependencies.
 
-**Live site:** https://YOUR-SITE.antideploy.app  <!-- replace after you deploy -->
+**Live site:** https://b-yash.antideploy.app/
 
 
 ## What makes it different
